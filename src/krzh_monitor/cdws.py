@@ -31,7 +31,7 @@ INSTANCE_FOR_INDEX = {
     "SITZUNGENDETAIL": "parlzh3",
 }
 DEFAULT_PAGE_SIZE = 100
-USER_AGENT = "krzh-monitor/0.1 (+https://github.com/mmznrSTAT)"
+USER_AGENT = "krzh-monitor/0.1 (+https://github.com/mmznr/krzh_monitor)"
 
 
 class CdwsError(RuntimeError):
