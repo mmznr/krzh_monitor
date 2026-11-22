@@ -1,8 +1,7 @@
-Ablaufschritte: 11 (0 neu) · Sitzungen: 29 · Traktanden: 0 aus PDF, 50 strukturiert · Geschäfte nachgeladen: 5
-Nicht gefunden: 407/2026
-geschaefte      230
-ablaufschritte  565
-sitzungen       56
-traktanden      267
-Briefing geschrieben: briefings/briefing-latest.md (2 relevant, 11 zur Prüfung)
+Ablaufschritte: 23 (23 neu) · Sitzungen: 28 · Traktanden: 143 aus PDF, 57 strukturiert · Geschäfte nachgeladen: 54
+geschaefte      284
+ablaufschritte  694
+sitzungen       72
+traktanden      453
+Briefing geschrieben: briefings/briefing-latest.md (9 relevant, 19 zur Prüfung)
 HTML geschrieben: briefings/briefing-latest.html
