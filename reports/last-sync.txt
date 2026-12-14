@@ -1,7 +1,7 @@
-Ablaufschritte: 32 (31 neu) · Sitzungen: 23 · Traktanden: 292 aus PDF, 32 strukturiert · Geschäfte nachgeladen: 26
-geschaefte      310
-ablaufschritte  789
+Ablaufschritte: 16 (16 neu) · Sitzungen: 11 · Traktanden: 310 aus PDF, 9 strukturiert · Geschäfte nachgeladen: 6
+geschaefte      316
+ablaufschritte  810
 sitzungen       88
-traktanden      821
-Briefing geschrieben: briefings/briefing-latest.md (11 relevant, 24 zur Prüfung)
+traktanden      1140
+Briefing geschrieben: briefings/briefing-latest.md (10 relevant, 9 zur Prüfung)
 HTML geschrieben: briefings/briefing-latest.html
